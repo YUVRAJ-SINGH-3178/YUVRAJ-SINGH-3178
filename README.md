@@ -6,7 +6,7 @@
 
 <!-- Dynamic Animated Typing Header -->
 <a href="https://github.com/YUVRAJ-SINGH-3178">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=DevSecOps+Engineer+%26+Cloud+Automation+%E2%98%81%EF%B8%8F;Creator+of+Etio+Auto-Doctor+(Live+on+GitHub+Marketplace)+%F0%9F%9A%80;Building+Errly:+AI+CLI+Crash+Explainer+%F0%9F%90%8D;Hardening+CI%2FCD+Pipelines+%26+Infrastructure+%E2%9A%99%EF%B8%8F;Docker+%E2%80%A2+Kubernetes+%E2%80%A2+AWS+%E2%80%A2+Terraform+%E2%80%A2+MERN+%F0%9F%9B%A1%EF%B8%8F;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=DevSecOps+Engineer+%26+Cloud+Automation+%E2%98%81%EF%B8%8F;Creator+of+Etio+Auto-Doctor+(Live+on+GitHub+Marketplace)+%F0%9F%9A%80;Building+Errly:+AI+CLI+Crash+Explainer+%F0%9F%90%8D;Hardening+CI%2FCD+Pipelines+%26+Infrastructure+%E2%9A%99%EF%B8%8F;Docker+%E2%80%A2+Kubernetes+%E2%80%A2+AWS+%E2%80%A2+Next.js+%E2%80%A2+FastAPI+%F0%9F%9B%A1%EF%B8%8F;" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -68,7 +68,7 @@ identity:
 
 ### ☁️ Cloud & DevSecOps
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,terraform,linux,nginx,git,bash" alt="Cloud & DevSecOps" />
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,terraform,linux,nginx,cloudflare,vercel" alt="Cloud & DevSecOps" />
 </a>
 
 </td>
@@ -76,7 +76,7 @@ identity:
 
 ### 💻 Programming Languages
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,dart,kotlin,cpp,bash" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,java,solidity,dart,kotlin,cpp,bash" alt="Programming Languages" />
 </a>
 
 </td>
@@ -86,7 +86,7 @@ identity:
 
 ### 🌐 Frontend & Mobile
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,flutter,tailwind,redux" alt="Frontend & Mobile" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,flutter,threejs,html,css" alt="Frontend & Mobile" />
 </a>
 
 </td>
@@ -94,8 +94,20 @@ identity:
 
 ### ⚙️ Backend & Databases
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase" alt="Backend & Databases" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,supabase,redis,sqlite,mongodb,firebase" alt="Backend & Databases" />
 </a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+
+### 🧠 AI / ML, Security & Testing
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv,vitest,jest,cypress,sentry,ipfs,git" alt="AI, ML, Security & Testing" />
+</a>
+<br/>
+<sub>Fastify • MCP • Groq • Sentence-Transformers • DuckDB • OpenSearch • MinIO • pytest • Playwright • Hardhat • Gitleaks</sub>
 
 </td>
 </tr>
@@ -200,14 +212,14 @@ End-to-end identity verification pipeline: discovers candidate social profiles v
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YUVRAJ-SINGH-3178&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YUVRAJ-SINGH-3178&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0" alt="Top Languages" />
 </p>
 
 <br/>
 
 | 🏅 Total Contributions | 📦 Public Repositories | 🚀 Published Actions | 📅 Active Member Since |
 |:---:|:---:|:---:|:---:|
-| **500+** | **30** | **GitHub Marketplace Author** | **Jul 2025** |
+| **645+** | **34** | **GitHub Marketplace Author** | **Jul 2025** |
 
 </div>
 
@@ -226,7 +238,7 @@ End-to-end identity verification pipeline: discovers candidate social profiles v
   <br/>
   <b>Pull Shark</b>
   <br/>
-  <sub>Bronze • Merged PRs</sub>
+  <sub>Bronze (x2) • Merged PRs</sub>
 </td>
 <td align="center" width="160px">
   <a href="https://github.com/YUVRAJ-SINGH-3178?tab=achievements">
